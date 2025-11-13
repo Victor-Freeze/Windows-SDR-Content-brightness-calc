@@ -9,3 +9,6 @@ I share it as a template file, so you will need a Google account to obtain your 
 
 https://docs.google.com/spreadsheets/d/1gpFettTx4A3gejfZC4OjuBNDUVBppCJ8posFi66RyL4/template/preview
 
+![The example of the calculationd](Calculations_Example.png)
+
+![How to set the calculated value in display HDR settings](Setting_SDR_Value.png)
